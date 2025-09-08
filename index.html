@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>MY PERSONAL BLOG PAGE</title>
+</head>
+<body>
+    <!--Header or Navbar-->
+    <div class="container-fluid" id="blogheader-section">
+     <header class="blog-header">
+        <h1>MY PERSONAL BLOG PAGE</h1>
+     </header>
+    </div>
+    <!--Navbar-->
+    <div class="container-fluid">
+ <nav class="navbar bg-body-tertiary">
+    <button class="btn btn-primary" type="button"><a href="index.html">HOME</a></button>
+    <button class="btn btn-primary" type="button"><a href="post1.html" target="_blank">BLOG</a></button>   
+    <button class="btn btn-secondary" type="button"><a href="#about">ABOUT</a></button>
+    <button class="btn btn-outline-secondary" type="button" id="darkModeToggle">🌙</a></button>
+</nav>
+    </div>
+
+      
+    <!--Hero or welcome section-->
+    <section class="container-fluid" id="blogHero-section">
+        <h1>Welcome</h1>
+        <p>“Hi, I’m Tarak, I write about coding and tech...”</p>
+    </section>
+
+    <!--Blog Posts section-->
+    <section class="posts">
+       <h2>Latest Posts</h2>
+        <article class="post">
+      <h3>🚀 Getting Started with HTML & CSS</h3>
+      <p>Learn the basics of building websites with HTML and CSS in this beginner-friendly guide...</p>
+      <a href="post1.html" class="read-more" target="_blank">Read More</a>
+    </article>
+
+    <article class="post">
+      <h3>⚡ JavaScript Tips & Tricks</h3>
+      <p>Boost your productivity with these simple but powerful JavaScript tips...</p>
+      <a href="post2.html" class="read-more" target="_blank">Read More</a>
+    </article>
+    </section>
+
+     <!-- About or Author Section -->
+  <section>
+    <div id="about" class="about">
+    <img src="WhatsApp Image 2025-09-08 at 13.36.59_cf678a2f(edited).jpg" alt="Author Photo" class="author-img">
+    </div>
+    <div class="about">
+        <h2>About Me</h2>
+        <p>Hi, I'm Tarak 👋. I'm a coding enthusiast and aspiring full-stack developer.</p>
+        <p>On this blog, I share my journey, tutorials, and resources to help others learn programming.</p>
+        <p>
+          <a href="https://github.com/TarakSai07" target="_blank" class="links">GitHub</a> | 
+          <a href="https://www.linkedin.com/in/tanagalataraksai" target="_blank" class="links">LinkedIn</a>
+        </p>
+    </div>
+  </section>
+
+   <!--footer section-->
+  <footer>
+    <p>&copy; 2025 My Personal Blog <b>By Tarak</b>. All rights reserved.</p>
+    <button id="scrollTopBtn">⬆ Top</button>
+  </footer>
+  <script src="script.js"></script>
+
+</body>
+</html>

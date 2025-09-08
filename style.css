@@ -1,0 +1,86 @@
+#blogheader-section{
+    background-image: url("pexels-photo-1591056.jpeg");
+    background-size :100%;
+    padding-bottom: 200px;
+    padding-top: 0px;
+    border-radius: 2px;
+}
+.blog-header{
+    padding: 10px;
+    text-align: center;
+    color: hsla(0, 0%, 100%, 0.66);
+}
+#blogHero-section{
+    text-align: center;
+    background-color: hsla(0, 0%, 60%);
+    padding: 20px;
+    margin-top: 10px;
+    width: fit-content;
+    border-radius: 10px;
+}
+.posts{
+    background-color: hsla(0, 0%, 90%);
+    padding : 20px;
+    margin-top: 5px;
+    border-radius: 10px;
+    text-align: center;
+}
+.post{
+    border-radius: 20px;
+    background-color: hsla(0, 0%, 100%, 0.66);
+    display: inline-block;
+}
+.read-more{
+    text-decoration: none;
+    display: inline-block;
+}
+.blogpage-header{
+    text-align: center;
+    background-color: hsla(0, 0%, 80%);
+    color: hsla(0, 0%, 40%);
+}
+.post-page{
+    background-color: lightgray;
+    border-radius: 10px;
+    padding: 50px;
+}
+.date{
+    font-weight: bolder;
+}
+.author-img{
+    width: 100px;
+}
+.about{
+    padding: 10px;
+}
+
+.links{
+    text-decoration: none;
+}
+footer{
+    background-color: hsl(0, 0%, 80%);
+    margin-top: 10px;
+    text-align: center;   
+}
+#scrollTopBtn{
+    padding: 5px;
+    border-radius: 20px;
+    border: 2px solid gray;
+}
+button a{
+    text-decoration: none;
+    color: white;
+}
+
+/* Light theme (default) */
+body {
+  background: #ffffff;
+  color: #222;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Dark theme (activated when .dark-mode is added to body) */
+body.dark-mode {
+  background: #121212;
+  color: #f1f1f1;
+}
